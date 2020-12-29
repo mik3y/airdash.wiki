@@ -42,3 +42,6 @@ You can point AirDash to this stream by adding it as an AIS/NMEA data source.
 
 When the server reaches the end of the file, it'll automatically "wrap around" and start replaying it again.
 
+## Credit
+
+Gracious thanks to Redditors `u/Nice-Weakness` and `u/martinrath77` for providing sample data that aided development!
